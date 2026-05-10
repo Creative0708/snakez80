@@ -8,7 +8,7 @@ Snake running on a custom Z80 computer. Made for TEJ4MP.
 
 - A Z8400-compatible CPU.
 - A TMM2016BP memory chip or compatible.
-- A PCB with the KiCAD design (TODO: add link to kicad design), or a breadboard with the equivalent schematic.
+- A PCB with the KiCAD design[./PCB], or a breadboard with the equivalent schematic.
 - An Arduino Nano.
 
 Connect everything, flash the [loader code](./loader) with the Arduino IDE, and open [`web/index.html`](web/index.html) or https://creative0708.github.io/snakez80/ in a browser.
